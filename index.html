@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop — Premium Software & AI Solutions</title>
+    <meta name="description" content="Loop transforms ideas into intelligent software solutions. AI, Software Development, Mobile Apps, Automation & Computer Vision.">
+    <meta name="keywords" content="AI, Software Development, Mobile Apps, Automation, Computer Vision, Loop, Saudi Arabia">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <img src="logo_2.png" alt="Loop" class="preloader-logo-img">
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+            <div class="preloader-counter">0%</div>
+        </div>
+    </div>
+
+    <!-- ========== CUSTOM CURSOR ========== -->
+    <div id="cursor" class="custom-cursor"></div>
+    <div id="cursor-follower" class="cursor-follower"></div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <header id="main-header" class="main-header">
+        <nav class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <img src="logo_2.png" alt="Loop" class="nav-logo-img">
+            </a>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
+                <span class="menu-line menu-line-1"></span>
+                <span class="menu-line menu-line-2"></span>
+                <span class="menu-line menu-line-3"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========== FULLSCREEN MENU ========== -->
+    <div id="menu-backdrop" class="menu-backdrop"></div>
+    <div id="fullscreen-menu" class="fullscreen-menu">
+        <div class="menu-bg-layer"></div>
+        <div class="menu-content">
+            <div class="menu-links">
+                <a href="#hero" class="menu-link active" data-index="01">
+                    <span class="menu-link-label">Home</span>
+                    <span class="menu-link-arrow">→</span>
+                </a>
+                <a href="#about" class="menu-link" data-index="02">
+                    <span class="menu-link-label">About</span>
+                    <span class="menu-link-arrow">→</span>
+                </a>
+                <a href="#services" class="menu-link" data-index="03">
+                    <span class="menu-link-label">Services</span>
+                    <span class="menu-link-arrow">→</span>
+                </a>
+                <a href="#projects" class="menu-link" data-index="04">
+                    <span class="menu-link-label">Projects</span>
+                    <span class="menu-link-arrow">→</span>
+                </a>
+                <a href="#contact" class="menu-link" data-index="05">
+                    <span class="menu-link-label">Contact</span>
+                    <span class="menu-link-arrow">→</span>
+                </a>
+            </div>
+            <div class="menu-footer">
+                <div class="menu-socials">
+                    <span class="menu-socials-label">Socials</span>
+                    <div class="menu-social-links">
+                        <a href="#" class="menu-social-link">LinkedIn</a>
+                        <a href="#" class="menu-social-link">Instagram</a>
+                        <a href="#" class="menu-social-link">GitHub</a>
+                    </div>
+                </div>
+                <div class="menu-contact-info">
+                    <a href="mailto:loopdev010@gmail.com" class="menu-email">loopdev010@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main id="smooth-content">
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-canvas" id="hero-canvas"></div>
+            <div class="hero-noise"></div>
+            <div class="hero-content">
+                <div class="hero-text-wrapper">
+                    <div class="hero-line hero-line-1">
+                        <span class="hero-word" data-delay="0">We</span>
+                        <span class="hero-word" data-delay="0.1">turn</span>
+                        <span class="hero-word" data-delay="0.2">your</span>
+                        <span class="hero-word" data-delay="0.3">ideas</span>
+                    </div>
+                    <div class="hero-line hero-line-2">
+                        <span class="hero-word" data-delay="0.4">into</span>
+                        <span class="hero-arrow-wrapper" data-delay="0.5">
+                            <svg class="hero-arrow" viewBox="0 0 60 40" fill="none">
+                                <path d="M5 30 Q 30 5, 55 15" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                <path d="M45 8 L 55 15 L 46 22" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                        <span class="hero-word" data-delay="0.6">powerful</span>
+                    </div>
+                    <div class="hero-line hero-line-3">
+                        <span class="hero-rotating-container" data-delay="0.7">
+                            <span class="hero-rotating-pill">
+                                <span class="hero-rotating-text active">AI</span>
+                                <span class="hero-rotating-text">Services</span>
+                                <span class="hero-rotating-text">App</span>
+                                <span class="hero-rotating-text">Web</span>
+                            </span>
+                        </span>
+                        <span class="hero-word" data-delay="0.8">solutions</span>
+                    </div>
+                </div>
+                <div class="hero-cta-row">
+                    <a href="#contact" class="hero-cta magnetic-btn">
+                        <span class="btn-text">Start a Project</span>
+                        <span class="btn-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <div class="hero-scroll-indicator">
+                        <div class="scroll-line"></div>
+                        <span class="scroll-text">Scroll to explore</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Hero showcase cards -->
+            <div class="hero-showcase" id="hero-showcase">
+                <div class="showcase-card" data-tilt="1">
+                    <div class="showcase-card-inner">
+                        <div class="showcase-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2"/><line x1="6" y1="18" x2="42" y2="18" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/><circle cx="17" cy="14" r="1.5" fill="currentColor"/><circle cx="22" cy="14" r="1.5" fill="currentColor"/></svg>
+                        </div>
+                        <span class="showcase-label">Web Dev</span>
+                    </div>
+                </div>
+                <div class="showcase-card" data-tilt="2">
+                    <div class="showcase-card-inner">
+                        <div class="showcase-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M24 12C20 18 20 30 24 36" stroke="currentColor" stroke-width="2"/><path d="M24 12C28 18 28 30 24 36" stroke="currentColor" stroke-width="2"/><line x1="8" y1="20" x2="40" y2="20" stroke="currentColor" stroke-width="2"/><line x1="8" y1="28" x2="40" y2="28" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <span class="showcase-label">AI Systems</span>
+                    </div>
+                </div>
+                <div class="showcase-card" data-tilt="3">
+                    <div class="showcase-card-inner">
+                        <div class="showcase-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><rect x="14" y="4" width="20" height="40" rx="4" stroke="currentColor" stroke-width="2"/><line x1="14" y1="12" x2="34" y2="12" stroke="currentColor" stroke-width="2"/><line x1="14" y1="36" x2="34" y2="36" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="40" r="1.5" fill="currentColor"/></svg>
+                        </div>
+                        <span class="showcase-label">Mobile Apps</span>
+                    </div>
+                </div>
+                <div class="showcase-card" data-tilt="4">
+                    <div class="showcase-card-inner">
+                        <div class="showcase-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6L6 16V32L24 42L42 32V16L24 6Z" stroke="currentColor" stroke-width="2"/><path d="M6 16L24 26M24 26L42 16M24 26V42" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <span class="showcase-label">Automation</span>
+                    </div>
+                </div>
+                <div class="showcase-card" data-tilt="5">
+                    <div class="showcase-card-inner">
+                        <div class="showcase-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="20" r="8" stroke="currentColor" stroke-width="2"/><path d="M16 20C16 20 20 28 24 28S32 20 32 20" stroke="currentColor" stroke-width="2"/><path d="M12 36C12 30 17 26 24 26S36 30 36 36" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="16" r="2" fill="currentColor"/></svg>
+                        </div>
+                        <span class="showcase-label">Computer Vision</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-left">
+                        <div class="about-label reveal-text">
+                            <span class="label-line"></span>
+                            <span>Who We Are</span>
+                        </div>
+                        <h2 class="about-heading">
+                            <span class="reveal-line"><span class="reveal-line-inner">WHO</span></span>
+                            <span class="reveal-line"><span class="reveal-line-inner">WE ARE</span></span>
+                        </h2>
+                    </div>
+                    <div class="about-right">
+                        <p class="about-description reveal-text-block">
+                            Loop is a team of innovators and problem solvers passionate about technology. We transform ideas into powerful digital solutions that drive growth and create real impact.
+                        </p>
+                        <p class="about-description reveal-text-block" style="margin-top: 1.5rem;">
+                            We help businesses navigate the digital landscape with smart, scalable and sustainable solutions — from AI-powered platforms to enterprise software and mobile experiences.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item reveal-stat">
+                                <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+                                <span class="stat-label">Projects Delivered</span>
+                            </div>
+                            <div class="stat-item reveal-stat">
+                                <span class="stat-number" data-count="30">0</span><span class="stat-suffix">+</span>
+                                <span class="stat-label">Happy Clients</span>
+                            </div>
+                            <div class="stat-item reveal-stat">
+                                <span class="stat-number" data-count="10">0</span><span class="stat-suffix">+</span>
+                                <span class="stat-label">AI Solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="services-section">
+            <div class="section-container">
+                <div class="services-header">
+                    <div class="about-label reveal-text">
+                        <span class="label-line"></span>
+                        <span>What We Do</span>
+                    </div>
+                    <h2 class="section-heading">
+                        <span class="reveal-line"><span class="reveal-line-inner">Our</span></span>
+                        <span class="reveal-line"><span class="reveal-line-inner">Services</span></span>
+                    </h2>
+                </div>
+                <div class="services-list">
+                    <div class="service-item" data-service="01">
+                        <div class="service-number">01</div>
+                        <div class="service-content">
+                            <h3 class="service-title">Web Development</h3>
+                            <p class="service-desc">Modern, responsive and high-performance websites and web applications that represent your brand.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                    <div class="service-item" data-service="02">
+                        <div class="service-number">02</div>
+                        <div class="service-content">
+                            <h3 class="service-title">Mobile App Development</h3>
+                            <p class="service-desc">User-friendly mobile applications for iOS & Android that deliver real value and exceptional experiences.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                    <div class="service-item" data-service="03">
+                        <div class="service-number">03</div>
+                        <div class="service-content">
+                            <h3 class="service-title">Software & System Development</h3>
+                            <p class="service-desc">Tailored enterprise software built for your processes, goals and growth. Scalable cloud architectures.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                    <div class="service-item" data-service="04">
+                        <div class="service-number">04</div>
+                        <div class="service-content">
+                            <h3 class="service-title">Artificial Intelligence</h3>
+                            <p class="service-desc">Smart AI-powered applications that automate, analyze and evolve your business with intelligent solutions.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                    <div class="service-item" data-service="05">
+                        <div class="service-number">05</div>
+                        <div class="service-content">
+                            <h3 class="service-title">AI Integration & Agents</h3>
+                            <p class="service-desc">Seamless AI integration into existing systems. Build intelligent agents that work autonomously.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                    <div class="service-item" data-service="06">
+                        <div class="service-number">06</div>
+                        <div class="service-content">
+                            <h3 class="service-title">Computer Vision</h3>
+                            <p class="service-desc">Advanced computer vision solutions for object detection, image recognition, and visual AI systems.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                    <div class="service-item" data-service="07">
+                        <div class="service-number">07</div>
+                        <div class="service-content">
+                            <h3 class="service-title">Automation</h3>
+                            <p class="service-desc">End-to-end workflow automation that reduces manual work and accelerates business operations.</p>
+                        </div>
+                        <div class="service-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="projects-header">
+                    <div class="about-label reveal-text">
+                        <span class="label-line"></span>
+                        <span>Featured Work</span>
+                    </div>
+                    <h2 class="section-heading">
+                        <span class="reveal-line"><span class="reveal-line-inner">Selected</span></span>
+                        <span class="reveal-line"><span class="reveal-line-inner">Projects</span></span>
+                    </h2>
+                </div>
+            </div>
+
+            <!-- Project 01 - SAQR -->
+            <div class="project-showcase" id="project-saqr">
+                <div class="project-visual-container">
+                    <div class="project-image-wrapper">
+                        <img src="saqr_laptop.jpg" alt="SAQR - AI Trading Platform" class="project-image">
+                        <div class="project-image-overlay"></div>
+                    </div>
+                    <div class="project-glass-panel">
+                        <div class="project-meta-row">
+                            <span class="project-number">01</span>
+                            <span class="project-client">Saudi Client</span>
+                        </div>
+                        <h3 class="project-title">SAQR</h3>
+                        <p class="project-subtitle">AI-Powered Automated Trading Platform</p>
+                        <p class="project-description">
+                            Saqr brings together multiple AI agents to analyze the market, generate trading strategies, and backtest them on historical data. After successful testing, strategies run in Paper Trading first — upgraded to Live Trading only with user approval, with strict risk-management controls.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Multi-Agent AI</span>
+                            <span class="project-tag">Market Analysis</span>
+                            <span class="project-tag">Strategy Generation</span>
+                            <span class="project-tag">Backtesting</span>
+                            <span class="project-tag">Paper Trading</span>
+                            <span class="project-tag">Live Trading</span>
+                            <span class="project-tag">Risk Management</span>
+                            <span class="project-tag">AI Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 02 - RE-HON -->
+            <div class="project-showcase" id="project-rehon">
+                <div class="project-visual-container reverse">
+                    <div class="project-image-wrapper">
+                        <img src="RE-HON.png" alt="Re-Hon — E-Book Marketplace & Reading App" class="project-image">
+                        <div class="project-image-overlay"></div>
+                    </div>
+                    <div class="project-glass-panel">
+                        <div class="project-meta-row">
+                            <span class="project-number">02</span>
+                            <span class="project-client">Mobile & Web Platform</span>
+                        </div>
+                        <h3 class="project-title">Re-Hon</h3>
+                        <p class="project-subtitle">E-Book Marketplace & Reading App</p>
+                        <p class="project-description">
+                            A full-stack, cross-platform e-book platform that gives users a seamless way to discover, browse, list, trade, and read digital books. Built with Flutter and a Node.js/Express backend, with secure authentication, MongoDB data management, and Cloudinary integration for digital content.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Node.js / Express</span>
+                            <span class="project-tag">MongoDB</span>
+                            <span class="project-tag">Cloudinary</span>
+                            <span class="project-tag">Cross-Platform</span>
+                            <span class="project-tag">E-Book Marketplace</span>
+                            <span class="project-tag">Authentication</span>
+                            <span class="project-tag">Mobile App</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 03 - BAWABET AL-ARABY -->
+            <div class="project-showcase" id="project-bawabet">
+                <div class="project-visual-container">
+                    <div class="project-image-wrapper">
+                        <img src="Bawbat.png" alt="Bawabet Al-Araby - Traffic Violation Platform" class="project-image">
+                        <div class="project-image-overlay"></div>
+                    </div>
+                    <div class="project-glass-panel">
+                        <div class="project-meta-row">
+                            <span class="project-number">03</span>
+                            <span class="project-client">Saudi Client</span>
+                        </div>
+                        <h3 class="project-title">Bawabet Al-Araby</h3>
+                        <p class="project-subtitle">Smart Traffic Violation Management</p>
+                        <p class="project-description">
+                            A smart platform using Scribe v2 Realtime for real-time voice streaming and speech recognition. Users can upload violation data, search license plates, verify violations, process Arabic voice commands, and trigger alerts — all in real time.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Scribe v2 Realtime</span>
+                            <span class="project-tag">Real-Time Streaming</span>
+                            <span class="project-tag">Arabic Speech Recognition</span>
+                            <span class="project-tag">License Plate Processing</span>
+                            <span class="project-tag">Violation Verification</span>
+                            <span class="project-tag">Alert System</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPABILITIES SECTION -->
+        <section id="capabilities" class="capabilities-section">
+            <div class="capabilities-bg"></div>
+            <div class="section-container">
+                <div class="capabilities-content">
+                    <div class="about-label reveal-text" style="justify-content: center;">
+                        <span class="label-line"></span>
+                        <span>Capabilities</span>
+                    </div>
+                    <h2 class="capabilities-heading">
+                        <span class="reveal-line"><span class="reveal-line-inner">Technology that</span></span>
+                        <span class="reveal-line"><span class="reveal-line-inner">drives the future</span></span>
+                    </h2>
+                </div>
+                <div class="capabilities-marquee">
+                    <div class="marquee-track">
+                        <span class="marquee-item">Artificial Intelligence</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Software Engineering</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Web Development</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Mobile Apps</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Automation</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Computer Vision</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Intelligent Systems</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">AI Agents</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Artificial Intelligence</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Software Engineering</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Web Development</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Mobile Apps</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Automation</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Computer Vision</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Intelligent Systems</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">AI Agents</span>
+                        <span class="marquee-separator">◆</span>
+                    </div>
+                </div>
+                <div class="capabilities-marquee reverse">
+                    <div class="marquee-track">
+                        <span class="marquee-item">Custom Solutions</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Cloud Architecture</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Data Engineering</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Enterprise Software</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Real-Time Systems</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Speech Recognition</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Trading Platforms</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">IoT Solutions</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Custom Solutions</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Cloud Architecture</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Data Engineering</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Enterprise Software</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Real-Time Systems</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Speech Recognition</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">Trading Platforms</span>
+                        <span class="marquee-separator">◆</span>
+                        <span class="marquee-item">IoT Solutions</span>
+                        <span class="marquee-separator">◆</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT / CTA SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="contact-grid">
+                    <div class="contact-left">
+                        <div class="about-label reveal-text">
+                            <span class="label-line"></span>
+                            <span>Start a Project</span>
+                        </div>
+                        <h2 class="contact-heading">
+                            <span class="reveal-line"><span class="reveal-line-inner">Let's build the</span></span>
+                            <span class="reveal-line"><span class="reveal-line-inner accent">future together.</span></span>
+                        </h2>
+                        <p class="contact-description reveal-text-block">
+                            Have a project in mind? Tell us about your goals, and let our team of experts bring your vision to life with precision and style.
+                        </p>
+                        <div class="contact-info-block reveal-text-block">
+                            <div class="contact-detail">
+                                <span class="contact-detail-label">Email</span>
+                                <a href="mailto:loopdev010@gmail.com" class="contact-detail-value">loopdev010@gmail.com</a>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-detail-label">Phone</span>
+                                <a href="tel:01143912497" class="contact-detail-value">01143912497</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-right">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group-label">I'm interested in...</div>
+                            <div class="form-tags">
+                                <button type="button" class="form-tag" data-value="Web Applications">Web Applications</button>
+                                <button type="button" class="form-tag" data-value="Mobile Apps">Mobile Apps</button>
+                                <button type="button" class="form-tag" data-value="Custom Software">Custom Software</button>
+                                <button type="button" class="form-tag" data-value="AI Solutions">AI Solutions</button>
+                                <button type="button" class="form-tag" data-value="AI Agents">AI Agents</button>
+                                <button type="button" class="form-tag" data-value="Automation">Automation</button>
+                                <button type="button" class="form-tag" data-value="Computer Vision">Computer Vision</button>
+                                <button type="button" class="form-tag" data-value="Other">Other</button>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="name">Your Name</label>
+                                    <input type="text" id="name" class="form-input" placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="email">Your Email</label>
+                                    <input type="email" id="email" class="form-input" placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="details">Project Details</label>
+                                <textarea id="details" class="form-input form-textarea" placeholder="Tell us about your project..."></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn magnetic-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="footer" class="footer-section">
+            <div class="section-container">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="footer-logo-row">
+                            <img src="logo_2.png" alt="Loop" class="footer-logo-img">
+                            <div class="footer-brand-text">
+                                <span class="footer-brand-name">Loop</span>
+                                <span class="footer-brand-tagline">Software Solutions</span>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Crafting premium digital experiences, enterprise software, and scalable cloud architectures. We don't just write code — we build digital businesses.
+                        </p>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4 class="footer-group-title">Company</h4>
+                        <a href="#about" class="footer-link">About</a>
+                        <a href="#projects" class="footer-link">Our Work</a>
+                        <a href="#services" class="footer-link">Services</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4 class="footer-group-title">Services</h4>
+                        <a href="#services" class="footer-link">Web Applications</a>
+                        <a href="#services" class="footer-link">Mobile Apps</a>
+                        <a href="#services" class="footer-link">Custom Software</a>
+                        <a href="#services" class="footer-link">AI & Automation</a>
+                        <a href="#services" class="footer-link">Computer Vision</a>
+                        <a href="#services" class="footer-link">AI Agents</a>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4 class="footer-group-title">Socials</h4>
+                        <a href="#" class="footer-link">LinkedIn</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">GitHub</a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-bottom">
+                    <div class="footer-back-top" id="back-to-top">
+                        <div class="back-top-circle">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                        </div>
+                        <span class="back-top-text">Back to Top</span>
+                    </div>
+                    <span class="footer-copy">© 2026 Loop Software Solutions. All rights reserved.</span>
+                    <div class="footer-legal">
+                        <a href="#" class="footer-legal-link">Privacy Policy</a>
+                        <a href="#" class="footer-legal-link">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
